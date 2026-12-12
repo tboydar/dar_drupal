@@ -1,2 +1,5 @@
 sites/*/*settings*.php
 
+# Site-specific data and SQLite sidecar files
+/sites/*/files/.ht.sqlite*
+/sites/*/files/*.sqlite*
